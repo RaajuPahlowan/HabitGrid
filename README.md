@@ -77,6 +77,10 @@ A week or month counts toward your streak when you reach your target in it, so o
 
 ### Stats that keep you honest
 
+<p align="center">
+  <img src="raju 6.png" alt="HabitGrid" width="240">
+</p>
+
 For every habit:
 
 - **Current streak** in days, weeks, or months depending on the goal
