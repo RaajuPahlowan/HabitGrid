@@ -202,10 +202,6 @@ Ideas and pull requests are welcome.
 
 Please keep the app **dependency-free, offline, and account-free**. That's the point of it.
 
-## License
-
-Released under the [MIT License](LICENSE).
-
 ---
 
 <div align="center">
