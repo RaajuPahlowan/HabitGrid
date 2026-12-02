@@ -62,6 +62,10 @@ HabitGrid is built around a different idea: **consistency over perfection**.
 - **Unlimited habits.** Add as many as you need. Reorder them with drag and drop, and swipe to delete.
 - **Customisation.** Choose from 12 colours and 16 icons for each habit, and edit them any time.
 
+<p align="center">
+  <img src="raju 6.png" alt="HabitGrid" width="240">
+</p>
+
 ### Goals that match real life
 
 - **Every day**, for things you want to do daily
@@ -76,10 +80,6 @@ A week or month counts toward your streak when you reach your target in it, so o
 - **Fast by design.** Each heatmap is drawn with a single SwiftUI `Canvas` rather than hundreds of individual views, so scrolling stays smooth even with many habits.
 
 ### Stats that keep you honest
-
-<p align="center">
-  <img src="raju 6.png" alt="HabitGrid" width="240">
-</p>
 
 For every habit:
 
