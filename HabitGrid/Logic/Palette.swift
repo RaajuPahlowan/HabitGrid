@@ -1,3 +1,10 @@
+//
+//  Palette.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftUI
 
 enum Palette {
@@ -16,7 +23,6 @@ enum Palette {
 }
 
 extension Color {
-    /// Creates a color from a hex string such as "#2DD4BF" or "2DD4BF".
     init(hex: String) {
         let cleaned = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
         var value: UInt64 = 0

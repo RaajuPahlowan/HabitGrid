@@ -1,6 +1,12 @@
+//
+//  HabitStats.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import Foundation
 
-/// Pure stats computation. Takes plain values (no SwiftData) so it is cheap and easy to unit test.
 struct HabitStats: Equatable {
     let total: Int
     let currentStreak: Int
@@ -20,7 +26,7 @@ struct HabitStats: Equatable {
         let component = period.component
         let needed = period == .daily ? 1 : max(1, goalCount)
 
-        // Count completions per period bucket (a bucket is a day, week or month start).
+        // a bucket is a day week or month start
         var counts: [Date: Int] = [:]
         for day in validDays {
             guard let start = calendar.dateInterval(of: component, for: day)?.start else { continue }
@@ -35,8 +41,6 @@ struct HabitStats: Equatable {
             calendar.date(byAdding: component, value: -1, to: date)
         }
 
-        // Current streak: walk back from the current period. The current period gets a
-        // grace pass if it isn't met yet, so a streak doesn't reset mid-day or mid-week.
         var current = 0
         if var cursor = calendar.dateInterval(of: component, for: todayStart)?.start {
             if !met.contains(cursor), let prev = previous(cursor) { cursor = prev }
@@ -47,7 +51,6 @@ struct HabitStats: Equatable {
             }
         }
 
-        // Best streak: longest run of consecutive met periods.
         var best = 0
         var run = 0
         var last: Date?

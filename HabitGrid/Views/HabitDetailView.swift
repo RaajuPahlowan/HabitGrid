@@ -1,3 +1,10 @@
+//
+//  HabitDetailView.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftData
 import SwiftUI
 
@@ -44,7 +51,6 @@ struct HabitDetailView: View {
         .sheet(isPresented: $showingShare) { ShareSheetView(habit: habit) }
     }
 
-    // MARK: - Calendar with backfill
 
     private func monthCalendar(days: Set<Date>) -> some View {
         let monthStart = calendar.dateInterval(of: .month, for: visibleMonth)?.start ?? visibleMonth

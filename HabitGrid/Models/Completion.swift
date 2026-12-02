@@ -1,9 +1,15 @@
+//
+//  Completion.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import Foundation
 import SwiftData
 
 @Model
 final class Completion {
-    /// Always the start of the day (local calendar) the habit was completed.
     var day: Date
     var habit: Habit?
 

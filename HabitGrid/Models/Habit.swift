@@ -1,3 +1,10 @@
+//
+//  Habit.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import Foundation
 import SwiftData
 import SwiftUI
@@ -83,7 +90,6 @@ final class Habit {
         return completions.contains { $0.day == day }
     }
 
-    /// Logs the day if it isn't logged yet, otherwise clears it.
     func toggle(on date: Date, context: ModelContext, calendar: Calendar = .current) {
         let day = calendar.startOfDay(for: date)
         if let existing = completions.first(where: { $0.day == day }) {

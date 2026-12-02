@@ -1,7 +1,13 @@
+//
+//  HabitEditView.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftData
 import SwiftUI
 
-/// Create a new habit (habit == nil) or edit an existing one.
 struct HabitEditView: View {
     @Environment(\.modelContext) private var context
     @Environment(\.dismiss) private var dismiss

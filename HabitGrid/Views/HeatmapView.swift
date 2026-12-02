@@ -1,7 +1,13 @@
+//
+//  HeatmapView.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftUI
 
-/// GitHub-style year heatmap. Drawn with a single Canvas (no per-tile views) so it stays
-/// fast even with many habits on screen. Today sits at the right-hand edge.
+
 struct HeatmapView: View {
     let days: Set<Date>
     let color: Color
@@ -22,7 +28,7 @@ struct HeatmapView: View {
             for column in 0..<weeks {
                 for row in 0..<7 {
                     let offset = (weeks - 1 - column) * 7 + (todayRow - row)
-                    if offset < 0 { continue } // future days in the current week
+                    if offset < 0 { continue }
                     guard let date = calendar.date(byAdding: .day, value: -offset, to: today) else { continue }
 
                     let rect = CGRect(

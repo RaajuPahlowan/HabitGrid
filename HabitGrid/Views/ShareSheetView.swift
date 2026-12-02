@@ -1,3 +1,10 @@
+//
+//  ShareSheetView.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftUI
 import UIKit
 import Photos
@@ -97,7 +104,6 @@ struct ShareSheetView: View {
             try await PHPhotoLibrary.shared().performChanges {
                 PHAssetChangeRequest.creationRequestForAsset(from: image)
             }
-            // A different preview may have been selected while the save was in progress.
             saved = self.image === image
         } catch {
             saveError = error.localizedDescription

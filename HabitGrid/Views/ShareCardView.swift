@@ -1,3 +1,10 @@
+//
+//  ShareCardView.swift
+//
+//  Created by Raaju Pahlowan on 1/12/26.
+//
+
+
 import SwiftUI
 
 enum ShareTheme: String, CaseIterable, Identifiable {
@@ -18,14 +25,11 @@ enum ShareFormat: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String { self == .square ? "Square" : "Story" }
 
-    /// Point size; rendered at 3x → 1080×1080 or 1080×1920.
     var size: CGSize { self == .square ? CGSize(width: 360, height: 360) : CGSize(width: 360, height: 640) }
     var weeks: Int { self == .square ? 53 : 26 }
 }
 
-/// A fixed-size, self-contained card that is rendered to an image for sharing.
-/// Takes plain values (not the SwiftData model) and uses explicit colors so the
-/// rendered image doesn't depend on the device's light/dark setting.
+
 struct ShareCardView: View {
     let name: String
     let icon: String
