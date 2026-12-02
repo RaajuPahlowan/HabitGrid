@@ -6,13 +6,6 @@
 
 A fast, private, offline habit tracker for iPhone. Every day you do the thing becomes a tile on a GitHub-style grid, and a missed day is just an empty square.
 
-![Platform](https://img.shields.io/badge/platform-iOS%2017%2B-blue)
-![Swift](https://img.shields.io/badge/Swift-5.9-orange)
-![UI](https://img.shields.io/badge/UI-SwiftUI-informational)
-![Storage](https://img.shields.io/badge/storage-SwiftData-informational)
-![License](https://img.shields.io/badge/license-MIT-green)
-![No account](https://img.shields.io/badge/account-none-success)
-
 </div>
 
 <!--
@@ -23,6 +16,10 @@ Add screenshots here once you have them, for example:
   <img src="docs/share.png" width="240" />
 </p>
 -->
+
+<p align="center">
+  <img src="HabitGrid.png" alt="HabitGrid" width="80%">
+</p>
 
 ---
 
